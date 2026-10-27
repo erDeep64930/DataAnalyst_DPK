@@ -1,0 +1,35 @@
+guava
+pomegranate
+apple
+elephant
+rem and e depend on the parent div 
+
+
+align-item work in y axis .
+justify-content work in x axis .
+
+display:flex
+align-item:center
+justify-content:center
+ this are used to place the item in center .
+
+ flex-direction:column
+ this will place the item in y-axis
+
+ display:flex -> the main problem with this is that it shrink itself and loses its width and image and text got distorted .
+ to protect this we use ->
+ flex-wrap:wrap -> via this div does not got placed in next line .
+
+ flex-shrink:0 jis div me ye property lagega usme shrink ni hoga baki sb me shrink ho jayega .
+
+ overflow:auto ->lagane se div scrllable ho jayega
+
+ rem -> depend on root element
+
+ em -> depend on nearest ancestor
+
+ vw -> depend on viewport width.
+
+ vh ->depend on viewport height
+
+ % -> depend on parent element dimension

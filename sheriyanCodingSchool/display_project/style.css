@@ -1,0 +1,396 @@
+
+/* ==================================
+   1. GLOBAL STYLING
+================================== */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f8fafc;
+  color: #1e293b;
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+h1, h2, h3, p {
+  margin-top: 0;
+}
+
+h1 {
+  font-size: clamp(2.2rem, 5vw, 4rem);
+  line-height: 1.15;
+}
+
+h2 {
+  font-size: 2rem;
+}
+
+/* ==================================
+   2. NAVBAR — DISPLAY FLEX
+================================== */
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 18px 7%;
+  background: #172554;
+  color: white;
+}
+
+.logo {
+  display: inline-block;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.logo span {
+  color: #60a5fa;
+}
+
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.nav-links a {
+  display: inline-block;
+  color: #dbeafe;
+  transition: color 0.2s;
+}
+
+.nav-links a:hover {
+  color: white;
+}
+
+/* ==================================
+   3. HERO — BLOCK + INLINE-BLOCK
+================================== */
+
+.hero {
+  display: block;
+  padding: 85px 7%;
+  background: linear-gradient(135deg, #dbeafe, #eff6ff);
+  text-align: center;
+}
+
+.hero-text {
+  max-width: 600px;
+  margin: 20px auto;
+  font-size: 1.1rem;
+}
+
+.eyebrow {
+  color: #2563eb;
+  font-size: 0.8rem;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.highlight {
+  display: inline;
+  color: #2563eb;
+  font-weight: bold;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 22px;
+  margin-top: 12px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font: inherit;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #1d4ed8;
+}
+
+/* ==================================
+   4. COMMON SECTIONS
+================================== */
+
+.section {
+  padding: 65px 7%;
+}
+
+.alternate {
+  background: #eef2ff;
+}
+
+.section-heading {
+  margin-bottom: 28px;
+}
+
+.section-heading > p:last-child {
+  color: #64748b;
+}
+
+.comparison-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+/* ==================================
+   5. CARDS — DISPLAY BLOCK
+================================== */
+
+.demo-card {
+  display: block;
+  min-width: 0;
+  padding: 24px;
+  margin-bottom: 22px;
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px #0f172a0a;
+}
+
+.comparison-grid .demo-card {
+  margin-bottom: 0;
+}
+
+.demo-card h3 {
+  margin-bottom: 8px;
+}
+
+.small-text {
+  color: #64748b;
+  font-size: 0.9rem;
+}
+
+/* ==================================
+   6. DISPLAY BLOCK
+================================== */
+
+.block-demo {
+  display: block;
+  padding: 10px;
+  margin-bottom: 8px;
+  background: #dbeafe;
+  border-radius: 5px;
+}
+
+/* ==================================
+   7. DISPLAY INLINE
+================================== */
+
+.inline-demo {
+  margin: 20px 0;
+}
+
+.inline-demo span {
+  display: inline;
+  padding: 5px;
+  background: #dcfce7;
+  color: #166534;
+  border-radius: 4px;
+}
+
+/* ==================================
+   8. DISPLAY INLINE-BLOCK
+================================== */
+
+.inline-block-demo {
+  display: inline-block;
+  width: 70px;
+  padding: 12px 5px;
+  margin: 4px 2px;
+  background: #f3e8ff;
+  color: #6b21a8;
+  text-align: center;
+  border-radius: 5px;
+}
+
+/* ==================================
+   9. DISPLAY FLEX
+================================== */
+
+.flex-demo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 18px;
+  margin: 18px 0;
+  background: #dbeafe;
+  border-radius: 8px;
+}
+
+.flex-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  color: #1d4ed8;
+}
+
+/* ==================================
+   10. DISPLAY GRID
+================================== */
+
+.grid-demo {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin: 18px 0;
+}
+
+.mini-card {
+  display: block;
+  padding: 20px 5px;
+  background: #dcfce7;
+  color: #166534;
+  text-align: center;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+/* ==================================
+   11. DISPLAY NONE
+================================== */
+
+.toggle-demo {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin: 18px 0;
+}
+
+.toggle-box {
+  display: block;
+  padding: 14px;
+  background: #dbeafe;
+  border: 1px solid #93c5fd;
+  border-radius: 6px;
+}
+
+/* Removes the element and its layout space */
+.hidden {
+  display: none;
+}
+
+/* ==================================
+   12. VISIBILITY HIDDEN
+================================== */
+
+.visibility-demo {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 18px 0;
+}
+
+.invisible {
+  visibility: hidden;
+}
+
+/* ==================================
+   13. CODE LABELS
+================================== */
+
+code {
+  display: inline-block;
+  padding: 5px 9px;
+  margin-top: 12px;
+  background: #f1f5f9;
+  color: #1d4ed8;
+  border-radius: 5px;
+  font-size: 0.85rem;
+}
+
+/* ==================================
+   14. REVISION SECTION
+================================== */
+
+.practice-section {
+  background: #172554;
+  color: white;
+}
+
+.practice-section .eyebrow {
+  color: #93c5fd;
+}
+
+.revision-list {
+  margin: 25px 0;
+}
+
+.revision-list p {
+  padding: 12px 16px;
+  margin-bottom: 10px;
+  background: #243761;
+  border-radius: 6px;
+}
+
+.footer {
+  padding: 25px;
+  background: #0f172a;
+  color: #cbd5e1;
+  text-align: center;
+}
+
+/* ==================================
+   15. RESPONSIVE DESIGN
+================================== */
+
+@media (max-width: 800px) {
+  .comparison-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .navbar {
+    padding: 18px 5%;
+  }
+}
+
+@media (max-width: 560px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nav-links {
+    gap: 14px;
+  }
+
+  .hero {
+    padding: 55px 6%;
+  }
+
+  .section {
+    padding: 45px 6%;
+  }
+
+  .comparison-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .grid-demo {
+    grid-template-columns: 1fr;
+  }
+
+  .flex-demo {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

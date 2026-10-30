@@ -1,0 +1,92 @@
+
+/* Sabhi elements ki sizing predictable rakhein */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f1f5f9;
+  color: #1e293b;
+}
+
+/* Header */
+.header {
+  display: block;
+  background-color: #172554;
+  color: white;
+  text-align: center;
+  padding: 30px 20px;
+}
+
+/* Main container */
+.container {
+  display: block;
+  width: 90%;
+  max-width: 800px;
+  margin: 30px auto;
+}
+
+.container h2 {
+  margin-bottom: 20px;
+}
+
+/* Main block project */
+.course-card {
+  display: block;
+  width: 100%;
+  padding: 20px;
+  margin-bottom: 20px;
+  border: 2px solid #cbd5e1;
+  border-radius: 10px;
+  background-color: white;
+}
+
+/* Different card colors */
+.html-card {
+  border-left: 6px solid #f97316;
+}
+
+.css-card {
+  border-left: 6px solid #2563eb;
+}
+
+.js-card {
+  border-left: 6px solid #16a34a;
+}
+
+/* Heading inside cards */
+.course-card h3 {
+  margin-top: 0;
+}
+
+/* Links styled as buttons */
+.course-card a {
+  display: inline-block;
+  padding: 10px 16px;
+  background-color: #2563eb;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+/* Footer */
+.footer {
+  display: block;
+  padding: 20px;
+  text-align: center;
+  background-color: #172554;
+  color: white;
+}
+
+/* Mobile screen */
+@media (max-width: 500px) {
+  .container {
+    width: 94%;
+  }
+
+  .course-card {
+    padding: 15px;
+  }
+}

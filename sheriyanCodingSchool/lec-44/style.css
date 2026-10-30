@@ -1,0 +1,19 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: white;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+}
+#btn{
+    padding: 10px 20px;
+     background-color: green; 
+    color:blue;
+  font-size: 20px;
+    border-radius: 10px;
+    cursor: pointer;
+}

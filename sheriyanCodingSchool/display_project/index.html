@@ -1,0 +1,241 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>CSS Display Masterclass</title>
+
+  <!-- External CSS file -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR: Flexbox -->
+  <header class="navbar">
+    <a href="#home" class="logo">Display<span>Lab</span></a>
+
+    <nav class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#basics">Basics</a>
+      <a href="#layouts">Layouts</a>
+      <a href="#practice">Practice</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO: Block elements -->
+    <section class="hero" id="home">
+      <p class="eyebrow">HTML + CSS PROJECT</p>
+
+      <h1>Understand CSS Display</h1>
+
+      <p class="hero-text">
+        Learn how HTML elements behave on a webpage using
+        <span class="highlight">real examples</span>.
+      </p>
+
+      <a href="#basics" class="btn">Explore Concepts</a>
+    </section>
+
+    <!-- BLOCK AND INLINE -->
+    <section class="section" id="basics">
+      <div class="section-heading">
+        <p class="eyebrow">01 — FUNDAMENTALS</p>
+        <h2>Block vs Inline</h2>
+        <p>Compare how elements occupy space.</p>
+      </div>
+
+      <div class="comparison-grid">
+
+        <article class="demo-card">
+          <h3>Block Elements</h3>
+          <p class="small-text">Each block starts on a new line.</p>
+
+          <div class="block-demo">Block One</div>
+          <div class="block-demo">Block Two</div>
+          <div class="block-demo">Block Three</div>
+
+          <code>display: block;</code>
+        </article>
+
+        <article class="demo-card">
+          <h3>Inline Elements</h3>
+          <p class="small-text">Items flow within the same line.</p>
+
+          <div class="inline-demo">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+          </div>
+
+          <code>display: inline;</code>
+        </article>
+
+        <article class="demo-card">
+          <h3>Inline-block</h3>
+          <p class="small-text">Same line with width and height.</p>
+
+          <div class="inline-block-demo">One</div>
+          <div class="inline-block-demo">Two</div>
+          <div class="inline-block-demo">Three</div>
+
+          <code>display: inline-block;</code>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- FLEX AND GRID -->
+    <section class="section alternate" id="layouts">
+      <div class="section-heading">
+        <p class="eyebrow">02 — LAYOUTS</p>
+        <h2>Flexbox vs Grid</h2>
+        <p>Build real layouts with CSS.</p>
+      </div>
+
+      <article class="demo-card layout-card">
+        <h3>Flexbox Navbar</h3>
+        <p class="small-text">
+          Logo and links are aligned using flexbox.
+        </p>
+
+        <div class="flex-demo">
+          <strong>MyWebsite</strong>
+          <div class="flex-links">
+            <span>Home</span>
+            <span>About</span>
+            <span>Contact</span>
+          </div>
+        </div>
+
+        <code>display: flex;</code>
+      </article>
+
+      <article class="demo-card layout-card">
+        <h3>CSS Grid Cards</h3>
+        <p class="small-text">
+          Three equal columns using grid.
+        </p>
+
+        <div class="grid-demo">
+          <div class="mini-card">HTML</div>
+          <div class="mini-card">CSS</div>
+          <div class="mini-card">JS</div>
+        </div>
+
+        <code>display: grid;</code>
+      </article>
+    </section>
+
+    <!-- NONE AND VISIBILITY -->
+    <section class="section">
+      <div class="section-heading">
+        <p class="eyebrow">03 — VISIBILITY</p>
+        <h2>Hide and Show Elements</h2>
+        <p>Understand the difference between display and visibility.</p>
+      </div>
+
+      <article class="demo-card">
+        <h3>display: none</h3>
+
+        <p class="small-text">
+          Click the button to hide or show the content.
+        </p>
+
+        <div class="toggle-demo">
+          <div class="toggle-box">First element</div>
+
+          <div class="toggle-box hidden" id="hiddenBox">
+            Second element
+          </div>
+
+          <div class="toggle-box">Third element</div>
+        </div>
+
+        <button
+          class="btn"
+          id="toggleButton"
+          type="button"
+          aria-controls="hiddenBox"
+          aria-expanded="false"
+        >
+          Show hidden element
+        </button>
+
+        <p class="small-text" id="toggleMessage" aria-live="polite">
+          The second element is hidden.
+        </p>
+
+        <code>display: none;</code>
+      </article>
+
+      <article class="demo-card">
+        <h3>visibility: hidden</h3>
+
+        <p class="small-text">
+          The middle element is invisible, but its space remains.
+        </p>
+
+        <div class="visibility-demo">
+          <div class="toggle-box">First</div>
+
+          <div class="toggle-box invisible">
+            Hidden
+          </div>
+
+          <div class="toggle-box">Third</div>
+        </div>
+
+        <code>visibility: hidden;</code>
+      </article>
+    </section>
+
+    <!-- PRACTICE -->
+    <section class="section practice-section" id="practice">
+      <p class="eyebrow">04 — REVISION</p>
+      <h2>Remember the Difference</h2>
+
+      <div class="revision-list">
+        <p><strong>Block:</strong> New line, normally full available width.</p>
+        <p><strong>Inline:</strong> Same text flow; width and height normally do not apply.</p>
+        <p><strong>Inline-block:</strong> Inline flow with width and height.</p>
+        <p><strong>Flex:</strong> Flexible one-dimensional layout.</p>
+        <p><strong>Grid:</strong> Rows and columns layout.</p>
+        <p><strong>None:</strong> Hidden and removed from normal layout.</p>
+      </div>
+
+      <a href="#home" class="btn">Back to Top ↑</a>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>DisplayLab — Learn CSS by Building Projects.</p>
+  </footer>
+
+  <!-- Small interaction for the hide/show demonstration -->
+  <script>
+    const toggleButton = document.getElementById("toggleButton");
+    const hiddenBox = document.getElementById("hiddenBox");
+    const toggleMessage = document.getElementById("toggleMessage");
+
+    toggleButton.addEventListener("click", function () {
+      const isHidden = hiddenBox.classList.toggle("hidden");
+
+      toggleButton.textContent = isHidden
+        ? "Show hidden element"
+        : "Hide element";
+
+      toggleButton.setAttribute("aria-expanded", String(!isHidden));
+
+      toggleMessage.textContent = isHidden
+        ? "The second element is hidden."
+        : "The second element is visible.";
+    });
+  </script>
+
+</body>
+</html>

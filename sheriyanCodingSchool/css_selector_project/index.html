@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CSS Display Playground</title>
+
+  <!-- External CSS file link -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <h1>CSS Display Playground</h1>
+
+  <!-- BLOCK -->
+  <div class="section">
+    <h2>1. display: block</h2>
+    <div class="block-demo">Main block element hoon</div>
+    <div class="block-demo">Main bhi new line se start hota hoon</div>
+    <p>
+      <code>block</code> element poori available width leta hai aur apne aap new line se start hota hai.
+    </p>
+  </div>
+
+  <!-- INLINE -->
+  <div class="section">
+    <h2>2. display: inline</h2>
+    <span class="inline-demo">Inline 1</span>
+    <span class="inline-demo">Inline 2</span>
+    <span class="inline-demo">Inline 3</span>
+    <p class="note">
+      <code>inline</code> elements same line me rehte hain; unpar width aur height ka effect nahi hota.
+    </p>
+  </div>
+
+  <!-- INLINE-BLOCK -->
+  <div class="section">
+    <h2>3. display: inline-block</h2>
+    <div class="inline-block-demo">Box 1</div>
+    <div class="inline-block-demo">Box 2</div>
+    <div class="inline-block-demo">Box 3</div>
+    <p class="note">
+      <code>inline-block</code> same line me rehta hai, lekin width, height, padding aur margin properly apply hote hain.
+    </p>
+  </div>
+
+  <!-- NONE -->
+  <div class="section">
+    <h2>4. display: none</h2>
+    <label for="toggle">
+      <input type="checkbox" id="toggle" class="show-hidden" />
+      Hidden box dikhao
+    </label>
+
+    <div class="hidden-box">
+      Ab main visible hoon! Pehle <code>display: none</code> ki wajah se main page se completely removed tha.
+    </div>
+  </div>
+
+  <!-- FLEX -->
+  <div class="section">
+    <h2>5. display: flex</h2>
+    <div class="flex-container">
+      <div class="flex-item">Item 1</div>
+      <div class="flex-item">Item 2</div>
+      <div class="flex-item">Item 3</div>
+    </div>
+    <p class="note">
+      <code>flex</code> children ko ek row me arrange karta hai. Yahan <code>space-between</code> se items ke beech equal space bana hai.
+    </p>
+  </div>
+
+  <!-- GRID -->
+  <div class="section">
+    <h2>6. display: grid</h2>
+    <div class="grid-container">
+      <div class="grid-item">Card 1</div>
+      <div class="grid-item">Card 2</div>
+      <div class="grid-item">Card 3</div>
+      <div class="grid-item">Card 4</div>
+      <div class="grid-item">Card 5</div>
+      <div class="grid-item">Card 6</div>
+    </div>
+    <p class="note">
+      <code>grid</code> elements ko rows aur columns me arrange karta hai. Yahan 3 columns ka layout banaya gaya hai.
+    </p>
+  </div>
+</body>
+</html>

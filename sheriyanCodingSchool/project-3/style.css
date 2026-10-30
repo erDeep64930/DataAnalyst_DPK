@@ -1,0 +1,80 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #102820;
+    color: white;
+}
+
+header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 10;
+}
+
+.logo {
+    font-size: 28px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+.parallax {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(
+        "https://images.unsplash.com/photo-1470770841072-f978cf4d019e"
+    );
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.parallax h1 {
+    font-size: clamp(36px, 7vw, 80px);
+    text-shadow: 2px 2px 8px black;
+}
+
+.second {
+    background-image: url(
+        "https://images.unsplash.com/photo-1448375240586-882707db888b"
+    );
+}
+
+.content {
+    min-height: 50vh;
+    padding: 100px 12%;
+    text-align: center;
+    background: #102820;
+}
+
+.content h2 {
+    font-size: 36px;
+    margin-bottom: 25px;
+}
+
+.content p {
+    max-width: 750px;
+    margin: auto;
+    font-size: 18px;
+    line-height: 1.8;
+}

@@ -1,0 +1,217 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>EMI Calculator</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header class="header">
+            <div class="logo">
+                <span class="logo-icon">₹</span>
+                <h2>EMI Calculator</h2>
+            </div>
+
+            <p>Plan your loan with confidence.</p>
+        </header>
+
+        <main class="calculator">
+
+            <!-- Left Section -->
+            <section class="calculator-input">
+
+                <h2>Calculate Your EMI</h2>
+                <p class="subtitle">
+                    Enter your loan details below.
+                </p>
+
+                <!-- Loan Amount -->
+                <div class="input-group">
+
+                    <label for="loanAmount">
+                        Loan Amount
+                    </label>
+
+                    <div class="input-box">
+                        <span>₹</span>
+
+                        <input
+                            type="number"
+                            id="loanAmount"
+                            value="500000"
+                            min="1000"
+                        >
+                    </div>
+
+                    <input
+                        type="range"
+                        id="amountRange"
+                        min="10000"
+                        max="10000000"
+                        step="10000"
+                        value="500000"
+                    >
+
+                    <div class="range-label">
+                        <span>₹10,000</span>
+                        <span>₹1 Crore</span>
+                    </div>
+
+                </div>
+
+                <!-- Interest Rate -->
+                <div class="input-group">
+
+                    <label for="interestRate">
+                        Interest Rate (% Per Year)
+                    </label>
+
+                    <div class="input-box">
+                        <input
+                            type="number"
+                            id="interestRate"
+                            value="8.5"
+                            min="0"
+                            max="100"
+                            step="0.1"
+                        >
+
+                        <span>%</span>
+                    </div>
+
+                    <input
+                        type="range"
+                        id="rateRange"
+                        min="1"
+                        max="20"
+                        step="0.1"
+                        value="8.5"
+                    >
+
+                    <div class="range-label">
+                        <span>1%</span>
+                        <span>20%</span>
+                    </div>
+
+                </div>
+
+                <!-- Loan Tenure -->
+                <div class="input-group">
+
+                    <label for="loanTenure">
+                        Loan Tenure (Years)
+                    </label>
+
+                    <div class="input-box">
+                        <input
+                            type="number"
+                            id="loanTenure"
+                            value="5"
+                            min="1"
+                            max="30"
+                        >
+
+                        <span>Years</span>
+                    </div>
+
+                    <input
+                        type="range"
+                        id="tenureRange"
+                        min="1"
+                        max="30"
+                        value="5"
+                    >
+
+                    <div class="range-label">
+                        <span>1 Year</span>
+                        <span>30 Years</span>
+                    </div>
+
+                </div>
+
+                <button id="calculateBtn">
+                    Calculate EMI →
+                </button>
+
+                <p id="errorMessage" class="error"></p>
+
+            </section>
+
+
+            <!-- Right Section -->
+            <section class="calculator-result">
+
+                <div class="result-heading">
+                    <span>Your Monthly EMI</span>
+                    <h1 id="monthlyEMI">₹0</h1>
+                    <p>Monthly payment amount</p>
+                </div>
+
+                <div class="result-cards">
+
+                    <div class="result-card">
+                        <span>Principal Amount</span>
+                        <h3 id="principalAmount">₹0</h3>
+                    </div>
+
+                    <div class="result-card">
+                        <span>Total Interest</span>
+                        <h3 id="totalInterest">₹0</h3>
+                    </div>
+
+                    <div class="result-card full">
+                        <span>Total Payment</span>
+                        <h3 id="totalPayment">₹0</h3>
+                    </div>
+
+                </div>
+
+                <!-- Payment Breakdown -->
+                <h3 class="breakdown-title">
+                    Payment Breakdown
+                </h3>
+
+                <div class="progress-bar">
+                    <div class="principal-bar" id="principalBar"></div>
+                    <div class="interest-bar" id="interestBar"></div>
+                </div>
+
+                <div class="legend">
+
+                    <div>
+                        <span class="dot principal-dot"></span>
+                        Principal
+                        <strong id="principalPercent">0%</strong>
+                    </div>
+
+                    <div>
+                        <span class="dot interest-dot"></span>
+                        Interest
+                        <strong id="interestPercent">0%</strong>
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+        <footer>
+            EMI Calculator Project | Built with HTML, CSS & JavaScript
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,864 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Medi Travel connects international patients with trusted healthcare services in India." />
+  <title>Medi Travel | World-Class Healthcare in India</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#123C55',
+            secondary: '#159C91',
+            light: '#F3F9F8',
+            dark: '#102D40'
+          },
+          fontFamily: {
+            sans: ['DM Sans', 'sans-serif'],
+            heading: ['Manrope', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: 'DM Sans', sans-serif; }
+    .hero-bg {
+      background:
+        linear-gradient(90deg, rgba(9,39,57,.92) 0%, rgba(9,39,57,.72) 48%, rgba(9,39,57,.10) 100%),
+        url('https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=2000&q=85')
+        center/cover;
+    }
+    .section-title { font-family: 'Manrope', sans-serif; }
+    .service-card { transition: .3s ease; }
+    .service-card:hover {
+      transform: translateY(-7px);
+      box-shadow: 0 18px 40px rgba(18,60,85,.10);
+    }
+    .faq-answer { display: none; }
+    .faq-item.active .faq-answer { display: block; }
+    .faq-item.active .faq-icon { transform: rotate(45deg); }
+  </style>
+</head>
+
+<body class="bg-white text-slate-700">
+
+<!-- TOP BAR -->
+<div class="bg-primary text-white text-sm hidden md:block">
+  <div class="max-w-7xl mx-auto px-6 py-2 flex justify-between">
+    <p>International Patient Care | Your Health, Our Priority</p>
+    <div class="flex gap-6">
+      <a href="mailto:info@meditravel.com" class="hover:text-teal-300">info@meditravel.com</a>
+      <a href="tel:+911234567890" class="hover:text-teal-300">+91 12345 67890</a>
+    </div>
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<header class="bg-white sticky top-0 z-50 shadow-sm">
+  <div class="max-w-7xl mx-auto px-5 lg:px-6">
+    <div class="h-20 flex items-center justify-between">
+
+      <a href="#home" class="flex items-center gap-2">
+        <div class="w-11 h-11 bg-secondary rounded-xl flex items-center justify-center text-white text-2xl font-bold">
+          M
+        </div>
+        <div>
+          <h1 class="text-2xl font-extrabold text-primary tracking-tight">MEDI<span class="text-secondary">TRAVEL</span></h1>
+          <p class="text-[9px] tracking-[3px] text-slate-500 font-semibold">HEALTHCARE CONNECT</p>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-slate-600">
+        <a href="#home" class="text-secondary">Home</a>
+        <a href="#about" class="hover:text-secondary">About Us</a>
+        <a href="#treatments" class="hover:text-secondary">Treatments</a>
+        <a href="#hospitals" class="hover:text-secondary">Hospitals</a>
+        <a href="#doctors" class="hover:text-secondary">Doctors</a>
+        <a href="#how-it-works" class="hover:text-secondary">How It Works</a>
+        <a href="#contact" class="hover:text-secondary">Contact</a>
+      </nav>
+
+      <a href="#contact" class="hidden md:inline-flex bg-secondary hover:bg-teal-700 text-white px-6 py-3 rounded-full font-bold text-sm transition">
+        Get Free Consultation
+      </a>
+
+      <button id="menuBtn" class="lg:hidden text-primary text-3xl" aria-label="Toggle menu" aria-expanded="false">
+        ☰
+      </button>
+    </div>
+
+    <nav id="mobileMenu" class="hidden lg:hidden pb-5 flex-col gap-4 text-sm font-semibold">
+      <a href="#home">Home</a>
+      <a href="#about">About Us</a>
+      <a href="#treatments">Treatments</a>
+      <a href="#hospitals">Hospitals</a>
+      <a href="#doctors">Doctors</a>
+      <a href="#how-it-works">How It Works</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO SECTION -->
+<section id="home" class="hero-bg min-h-[660px] flex items-center">
+  <div class="max-w-7xl mx-auto px-6 w-full py-20">
+    <div class="max-w-2xl text-white">
+
+      <span class="inline-flex items-center gap-2 bg-white/15 border border-white/30 rounded-full px-4 py-2 text-sm mb-7">
+        <span class="w-2 h-2 rounded-full bg-teal-400"></span>
+        Your Trusted Medical Travel Partner
+      </span>
+
+      <h2 class="section-title text-4xl md:text-6xl font-extrabold leading-tight mb-6">
+        World-Class Healthcare,
+        <span class="text-teal-300">Made Accessible.</span>
+      </h2>
+
+      <p class="text-lg text-slate-200 leading-8 mb-9 max-w-xl">
+        Discover quality medical treatment in India with personalized
+        patient care, trusted hospital connections and complete travel assistance.
+      </p>
+
+      <div class="flex flex-wrap gap-4">
+        <a href="#contact" class="bg-secondary hover:bg-teal-700 px-7 py-4 rounded-lg font-bold transition">
+          Find Your Treatment →
+        </a>
+        <a href="#how-it-works" class="border border-white/70 hover:bg-white hover:text-primary px-7 py-4 rounded-lg font-bold transition">
+          How It Works
+        </a>
+      </div>
+
+      <div class="grid grid-cols-3 gap-5 mt-14 max-w-lg border-t border-white/25 pt-7">
+        <div>
+          <h3 class="text-2xl font-extrabold text-teal-300">24/7</h3>
+          <p class="text-sm text-slate-200 mt-1">Patient Support</p>
+        </div>
+        <div>
+          <h3 class="text-2xl font-extrabold text-teal-300">1:1</h3>
+          <p class="text-sm text-slate-200 mt-1">Personal Guidance</p>
+        </div>
+        <div>
+          <h3 class="text-2xl font-extrabold text-teal-300">360°</h3>
+          <p class="text-sm text-slate-200 mt-1">Travel Assistance</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST STRIP -->
+<section class="relative z-10 -mt-8 max-w-6xl mx-auto px-5">
+  <div class="bg-white rounded-2xl shadow-xl grid grid-cols-2 md:grid-cols-4 gap-6 p-7">
+    <div class="flex items-center gap-3">
+      <span class="text-3xl">🏥</span>
+      <div>
+        <h4 class="font-bold text-primary">Hospital Network</h4>
+        <p class="text-xs text-slate-500">Partner connections</p>
+      </div>
+    </div>
+    <div class="flex items-center gap-3">
+      <span class="text-3xl">👨‍⚕️</span>
+      <div>
+        <h4 class="font-bold text-primary">Doctor Guidance</h4>
+        <p class="text-xs text-slate-500">Specialist referrals</p>
+      </div>
+    </div>
+    <div class="flex items-center gap-3">
+      <span class="text-3xl">✈️</span>
+      <div>
+        <h4 class="font-bold text-primary">Travel Support</h4>
+        <p class="text-xs text-slate-500">Journey assistance</p>
+      </div>
+    </div>
+    <div class="flex items-center gap-3">
+      <span class="text-3xl">💙</span>
+      <div>
+        <h4 class="font-bold text-primary">Patient First</h4>
+        <p class="text-xs text-slate-500">Personalized care</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="py-24">
+  <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-16 items-center">
+
+    <div class="relative">
+      <img
+        src="https://images.unsplash.com/photo-1551076805-e1869033e561?auto=format&fit=crop&w=1000&q=85"
+        alt="Healthcare professional in a modern medical facility"
+        class="rounded-3xl w-full h-[480px] object-cover"
+      />
+      <div class="absolute -bottom-7 -right-4 md:right-[-25px] bg-secondary text-white p-7 rounded-2xl shadow-xl max-w-[230px]">
+        <p class="text-3xl font-extrabold">With You</p>
+        <p class="text-sm mt-2">At every step of your healthcare journey.</p>
+      </div>
+    </div>
+
+    <div class="pt-5">
+      <span class="text-secondary uppercase font-bold text-sm tracking-[3px]">About Medi Travel</span>
+      <h2 class="section-title text-3xl md:text-4xl text-primary font-extrabold mt-4 leading-tight">
+        Making Quality Healthcare Accessible Across Borders
+      </h2>
+      <p class="mt-6 leading-8 text-slate-500">
+        MEDI TRAVEL helps international patients explore healthcare
+        options in India. We connect patients with hospitals and
+        healthcare professionals while coordinating the practical
+        details of their medical journey.
+      </p>
+      <p class="mt-4 leading-8 text-slate-500">
+        From the first enquiry to travel planning and follow-up
+        coordination, our team aims to make the experience simpler
+        and more comfortable.
+      </p>
+
+      <div class="grid sm:grid-cols-2 gap-4 mt-8">
+        <div class="flex gap-3">
+          <span class="text-secondary text-xl">✓</span>
+          <span class="font-semibold text-primary">Personalized assistance</span>
+        </div>
+        <div class="flex gap-3">
+          <span class="text-secondary text-xl">✓</span>
+          <span class="font-semibold text-primary">Hospital coordination</span>
+        </div>
+        <div class="flex gap-3">
+          <span class="text-secondary text-xl">✓</span>
+          <span class="font-semibold text-primary">Travel guidance</span>
+        </div>
+        <div class="flex gap-3">
+          <span class="text-secondary text-xl">✓</span>
+          <span class="font-semibold text-primary">Patient support</span>
+        </div>
+      </div>
+
+      <a href="#contact" class="inline-block mt-9 bg-primary hover:bg-secondary text-white px-7 py-4 rounded-lg font-bold transition">
+        Know More About Us →
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- TREATMENTS -->
+<section id="treatments" class="py-24 bg-light">
+  <div class="max-w-7xl mx-auto px-6">
+
+    <div class="text-center max-w-2xl mx-auto mb-14">
+      <span class="text-secondary uppercase font-bold text-sm tracking-[3px]">Our Specialities</span>
+      <h2 class="section-title text-3xl md:text-4xl font-extrabold text-primary mt-4">
+        Explore Medical Treatments
+      </h2>
+      <p class="text-slate-500 mt-4 leading-7">
+        Explore different medical specialities and connect with
+        healthcare providers for information about treatment options.
+      </p>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+      <a href="#contact" class="service-card bg-white rounded-2xl p-7 border border-slate-100">
+        <div class="w-14 h-14 rounded-xl bg-red-50 flex items-center justify-center text-3xl">❤️</div>
+        <h3 class="text-xl font-bold text-primary mt-6">Cardiology</h3>
+        <p class="text-sm text-slate-500 mt-3 leading-6">Explore heart and cardiovascular care options.</p>
+        <span class="text-secondary font-bold text-sm inline-block mt-5">Explore More →</span>
+      </a>
+
+      <a href="#contact" class="service-card bg-white rounded-2xl p-7 border border-slate-100">
+        <div class="w-14 h-14 rounded-xl bg-blue-50 flex items-center justify-center text-3xl">🦴</div>
+        <h3 class="text-xl font-bold text-primary mt-6">Orthopaedics</h3>
+        <p class="text-sm text-slate-500 mt-3 leading-6">Explore bone, joint and spine care options.</p>
+        <span class="text-secondary font-bold text-sm inline-block mt-5">Explore More →</span>
+      </a>
+
+      <a href="#contact" class="service-card bg-white rounded-2xl p-7 border border-slate-100">
+        <div class="w-14 h-14 rounded-xl bg-purple-50 flex items-center justify-center text-3xl">🧬</div>
+        <h3 class="text-xl font-bold text-primary mt-6">Oncology</h3>
+        <p class="text-sm text-slate-500 mt-3 leading-6">Connect with cancer care specialists and centres.</p>
+        <span class="text-secondary font-bold text-sm inline-block mt-5">Explore More →</span>
+      </a>
+
+      <a href="#contact" class="service-card bg-white rounded-2xl p-7 border border-slate-100">
+        <div class="w-14 h-14 rounded-xl bg-teal-50 flex items-center justify-center text-3xl">🧠</div>
+        <h3 class="text-xl font-bold text-primary mt-6">Neurology</h3>
+        <p class="text-sm text-slate-500 mt-3 leading-6">Explore neurological and brain care services.</p>
+        <span class="text-secondary font-bold text-sm inline-block mt-5">Explore More →</span>
+      </a>
+
+      <a href="#contact" class="service-card bg-white rounded-2xl p-7 border border-slate-100">
+        <div class="w-14 h-14 rounded-xl bg-pink-50 flex items-center justify-center text-3xl">👶</div>
+        <h3 class="text-xl font-bold text-primary mt-6">Fertility Care</h3>
+        <p class="text-sm text-slate-500 mt-3 leading-6">Explore fertility and reproductive health services.</p>
+        <span class="text-secondary font-bold text-sm inline-block mt-5">Explore More →</span>
+      </a>
+
+      <a href="#contact" class="service-card bg-white rounded-2xl p-7 border border-slate-100">
+        <div class="w-14 h-14 rounded-xl bg-orange-50 flex items-center justify-center text-3xl">🩺</div>
+        <h3 class="text-xl font-bold text-primary mt-6">General Surgery</h3>
+        <p class="text-sm text-slate-500 mt-3 leading-6">Explore surgical consultations and treatment options.</p>
+        <span class="text-secondary font-bold text-sm inline-block mt-5">Explore More →</span>
+      </a>
+
+      <a href="#contact" class="service-card bg-white rounded-2xl p-7 border border-slate-100">
+        <div class="w-14 h-14 rounded-xl bg-yellow-50 flex items-center justify-center text-3xl">👁️</div>
+        <h3 class="text-xl font-bold text-primary mt-6">Ophthalmology</h3>
+        <p class="text-sm text-slate-500 mt-3 leading-6">Explore eye care and vision treatment services.</p>
+        <span class="text-secondary font-bold text-sm inline-block mt-5">Explore More →</span>
+      </a>
+
+      <a href="#contact" class="service-card bg-white rounded-2xl p-7 border border-slate-100">
+        <div class="w-14 h-14 rounded-xl bg-green-50 flex items-center justify-center text-3xl">🦷</div>
+        <h3 class="text-xl font-bold text-primary mt-6">Dental Care</h3>
+        <p class="text-sm text-slate-500 mt-3 leading-6">Explore dental and oral healthcare options.</p>
+        <span class="text-secondary font-bold text-sm inline-block mt-5">Explore More →</span>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="py-24 bg-primary text-white">
+  <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-16 items-center">
+
+    <div>
+      <span class="text-teal-300 uppercase font-bold tracking-[3px] text-sm">Why Choose Us</span>
+      <h2 class="section-title text-3xl md:text-4xl font-extrabold mt-4 leading-tight">
+        Your Healthcare Journey Deserves Personal Attention
+      </h2>
+      <p class="text-slate-300 mt-6 leading-8">
+        International medical travel involves many decisions.
+        We help patients navigate the process with organized
+        communication and practical assistance.
+      </p>
+
+      <div class="space-y-7 mt-9">
+        <div class="flex gap-5">
+          <div class="w-12 h-12 shrink-0 rounded-xl bg-white/10 flex items-center justify-center text-2xl">🏥</div>
+          <div>
+            <h3 class="font-bold text-lg">Hospital Coordination</h3>
+            <p class="text-sm text-slate-300 mt-2">Assistance with connecting to suitable healthcare providers.</p>
+          </div>
+        </div>
+        <div class="flex gap-5">
+          <div class="w-12 h-12 shrink-0 rounded-xl bg-white/10 flex items-center justify-center text-2xl">👩‍💼</div>
+          <div>
+            <h3 class="font-bold text-lg">Dedicated Patient Coordinator</h3>
+            <p class="text-sm text-slate-300 mt-2">A point of contact to help organize your medical journey.</p>
+          </div>
+        </div>
+        <div class="flex gap-5">
+          <div class="w-12 h-12 shrink-0 rounded-xl bg-white/10 flex items-center justify-center text-2xl">✈️</div>
+          <div>
+            <h3 class="font-bold text-lg">Travel & Accommodation Support</h3>
+            <p class="text-sm text-slate-300 mt-2">Practical guidance for travel, accommodation and local arrangements.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <img
+        src="https://images.unsplash.com/photo-1584982751601-97dcc096659c?auto=format&fit=crop&w=1000&q=85"
+        alt="Doctor discussing healthcare with a patient"
+        class="rounded-3xl w-full h-[500px] object-cover"
+      />
+    </div>
+  </div>
+</section>
+
+<!-- HOSPITALS -->
+<section id="hospitals" class="py-24">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="flex flex-wrap justify-between items-end gap-5 mb-12">
+      <div>
+        <span class="text-secondary uppercase font-bold tracking-[3px] text-sm">Healthcare Network</span>
+        <h2 class="section-title text-3xl md:text-4xl font-extrabold text-primary mt-3">Explore Partner Hospitals</h2>
+        <p class="text-slate-500 mt-3">Discover healthcare facilities and their specialities.</p>
+      </div>
+      <a href="#contact" class="text-secondary font-bold">View All Hospitals →</a>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-7">
+      <div class="service-card rounded-2xl overflow-hidden border border-slate-100">
+        <img src="https://images.unsplash.com/photo-1586773860418-d37222d8fce3?auto=format&fit=crop&w=800&q=85" alt="Modern hospital building" class="h-56 w-full object-cover">
+        <div class="p-6">
+          <span class="text-xs font-bold text-secondary uppercase">New Delhi, India</span>
+          <h3 class="text-xl text-primary font-bold mt-2">Featured Hospital One</h3>
+          <p class="text-slate-500 text-sm mt-3">Multispeciality healthcare facility.</p>
+          <a href="#contact" class="inline-block mt-5 font-bold text-secondary text-sm">Enquire Now →</a>
+        </div>
+      </div>
+
+      <div class="service-card rounded-2xl overflow-hidden border border-slate-100">
+        <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=800&q=85" alt="Hospital interior" class="h-56 w-full object-cover">
+        <div class="p-6">
+          <span class="text-xs font-bold text-secondary uppercase">Mumbai, India</span>
+          <h3 class="text-xl text-primary font-bold mt-2">Featured Hospital Two</h3>
+          <p class="text-slate-500 text-sm mt-3">Advanced medical and surgical services.</p>
+          <a href="#contact" class="inline-block mt-5 font-bold text-secondary text-sm">Enquire Now →</a>
+        </div>
+      </div>
+
+      <div class="service-card rounded-2xl overflow-hidden border border-slate-100">
+        <img src="https://images.unsplash.com/photo-1538108149393-fbbd81895907?auto=format&fit=crop&w=800&q=85" alt="Modern medical centre" class="h-56 w-full object-cover">
+        <div class="p-6">
+          <span class="text-xs font-bold text-secondary uppercase">Chennai, India</span>
+          <h3 class="text-xl text-primary font-bold mt-2">Featured Hospital Three</h3>
+          <p class="text-slate-500 text-sm mt-3">Patient-focused specialty care.</p>
+          <a href="#contact" class="inline-block mt-5 font-bold text-secondary text-sm">Enquire Now →</a>
+        </div>
+      </div>
+    </div>
+    <p class="text-xs text-slate-400 mt-5">Sample hospital cards for layout demonstration. Replace with verified partner information before publishing.</p>
+  </div>
+</section>
+
+<!-- DOCTORS -->
+<section id="doctors" class="py-24 bg-light">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="text-center max-w-2xl mx-auto mb-12">
+      <span class="text-secondary uppercase font-bold tracking-[3px] text-sm">Medical Experts</span>
+      <h2 class="section-title text-3xl md:text-4xl font-extrabold text-primary mt-3">Meet Our Featured Doctors</h2>
+      <p class="text-slate-500 mt-4">Explore specialist profiles and request a consultation.</p>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div class="bg-white rounded-2xl overflow-hidden shadow-sm text-center">
+        <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=600&q=85" alt="Doctor profile placeholder" class="w-full h-64 object-cover">
+        <div class="p-5">
+          <h3 class="text-lg font-bold text-primary">Doctor Profile One</h3>
+          <p class="text-secondary text-sm mt-1">Cardiology</p>
+          <a href="#contact" class="text-primary font-bold text-sm mt-4 inline-block">Request Consultation →</a>
+        </div>
+      </div>
+      <div class="bg-white rounded-2xl overflow-hidden shadow-sm text-center">
+        <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=600&q=85" alt="Doctor profile placeholder" class="w-full h-64 object-cover">
+        <div class="p-5">
+          <h3 class="text-lg font-bold text-primary">Doctor Profile Two</h3>
+          <p class="text-secondary text-sm mt-1">Oncology</p>
+          <a href="#contact" class="text-primary font-bold text-sm mt-4 inline-block">Request Consultation →</a>
+        </div>
+      </div>
+      <div class="bg-white rounded-2xl overflow-hidden shadow-sm text-center">
+        <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=600&q=85" alt="Doctor profile placeholder" class="w-full h-64 object-cover">
+        <div class="p-5">
+          <h3 class="text-lg font-bold text-primary">Doctor Profile Three</h3>
+          <p class="text-secondary text-sm mt-1">Orthopaedics</p>
+          <a href="#contact" class="text-primary font-bold text-sm mt-4 inline-block">Request Consultation →</a>
+        </div>
+      </div>
+      <div class="bg-white rounded-2xl overflow-hidden shadow-sm text-center">
+        <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=600&q=85" alt="Doctor profile placeholder" class="w-full h-64 object-cover">
+        <div class="p-5">
+          <h3 class="text-lg font-bold text-primary">Doctor Profile Four</h3>
+          <p class="text-secondary text-sm mt-1">Neurology</p>
+          <a href="#contact" class="text-primary font-bold text-sm mt-4 inline-block">Request Consultation →</a>
+        </div>
+      </div>
+    </div>
+    <p class="text-xs text-slate-400 mt-5 text-center">Illustrative doctor profiles. Add real credentials and hospital affiliations only after verification.</p>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section id="how-it-works" class="py-24">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="text-center max-w-2xl mx-auto mb-16">
+      <span class="text-secondary uppercase font-bold tracking-[3px] text-sm">Simple Process</span>
+      <h2 class="section-title text-3xl md:text-4xl font-extrabold text-primary mt-3">How It Works</h2>
+      <p class="text-slate-500 mt-4">We help organize your medical travel journey, one step at a time.</p>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-8">
+      <div class="text-center">
+        <div class="w-20 h-20 mx-auto bg-light rounded-full flex items-center justify-center text-3xl">📝</div>
+        <span class="text-secondary text-sm font-extrabold mt-5 block">STEP 01</span>
+        <h3 class="font-bold text-primary mt-2">Send Enquiry</h3>
+        <p class="text-sm text-slate-500 mt-2">Share your treatment needs and medical details securely.</p>
+      </div>
+      <div class="text-center">
+        <div class="w-20 h-20 mx-auto bg-light rounded-full flex items-center justify-center text-3xl">💬</div>
+        <span class="text-secondary text-sm font-extrabold mt-5 block">STEP 02</span>
+        <h3 class="font-bold text-primary mt-2">Get Guidance</h3>
+        <p class="text-sm text-slate-500 mt-2">Discuss your enquiry with a patient coordinator.</p>
+      </div>
+      <div class="text-center">
+        <div class="w-20 h-20 mx-auto bg-light rounded-full flex items-center justify-center text-3xl">🏥</div>
+        <span class="text-secondary text-sm font-extrabold mt-5 block">STEP 03</span>
+        <h3 class="font-bold text-primary mt-2">Explore Options</h3>
+        <p class="text-sm text-slate-500 mt-2">Receive suitable hospital and doctor information.</p>
+      </div>
+      <div class="text-center">
+        <div class="w-20 h-20 mx-auto bg-light rounded-full flex items-center justify-center text-3xl">✈️</div>
+        <span class="text-secondary text-sm font-extrabold mt-5 block">STEP 04</span>
+        <h3 class="font-bold text-primary mt-2">Plan Your Travel</h3>
+        <p class="text-sm text-slate-500 mt-2">Coordinate travel, visa and accommodation arrangements.</p>
+      </div>
+      <div class="text-center">
+        <div class="w-20 h-20 mx-auto bg-light rounded-full flex items-center justify-center text-3xl">💙</div>
+        <span class="text-secondary text-sm font-extrabold mt-5 block">STEP 05</span>
+        <h3 class="font-bold text-primary mt-2">Patient Support</h3>
+        <p class="text-sm text-slate-500 mt-2">Receive assistance with coordination and follow-up.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRAVEL SUPPORT -->
+<section class="py-24 bg-light">
+  <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-14 items-center">
+    <div>
+      <span class="text-secondary uppercase font-bold tracking-[3px] text-sm">International Patient Services</span>
+      <h2 class="section-title text-3xl md:text-4xl font-extrabold text-primary mt-4">
+        Beyond Treatment, We Help Plan Your Journey
+      </h2>
+      <p class="text-slate-500 mt-5 leading-8">
+        Traveling internationally for healthcare requires thoughtful
+        planning. Our coordination services help patients understand
+        the practical arrangements involved in visiting India.
+      </p>
+
+      <div class="grid sm:grid-cols-2 gap-5 mt-8">
+        <div class="bg-white rounded-xl p-5">
+          <span class="text-2xl">🛂</span>
+          <h3 class="font-bold text-primary mt-3">Medical Visa Guidance</h3>
+          <p class="text-sm text-slate-500 mt-2">Information about medical visa processes and documentation.</p>
+        </div>
+        <div class="bg-white rounded-xl p-5">
+          <span class="text-2xl">🏨</span>
+          <h3 class="font-bold text-primary mt-3">Accommodation</h3>
+          <p class="text-sm text-slate-500 mt-2">Guidance about nearby accommodation options.</p>
+        </div>
+        <div class="bg-white rounded-xl p-5">
+          <span class="text-2xl">🚕</span>
+          <h3 class="font-bold text-primary mt-3">Airport Transfers</h3>
+          <p class="text-sm text-slate-500 mt-2">Help coordinating local transportation arrangements.</p>
+        </div>
+        <div class="bg-white rounded-xl p-5">
+          <span class="text-2xl">🌍</span>
+          <h3 class="font-bold text-primary mt-3">Language Support</h3>
+          <p class="text-sm text-slate-500 mt-2">Assistance exploring communication support options.</p>
+        </div>
+      </div>
+      <a href="#contact" class="inline-block mt-8 bg-secondary text-white px-7 py-4 rounded-lg font-bold hover:bg-primary transition">Plan Your Journey →</a>
+    </div>
+
+    <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1000&q=85"
+      alt="Airplane travelling across the world"
+      class="rounded-3xl w-full h-[480px] object-cover">
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="py-24">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="text-center mb-12">
+      <span class="text-secondary uppercase font-bold tracking-[3px] text-sm">Patient Experiences</span>
+      <h2 class="section-title text-3xl md:text-4xl text-primary font-extrabold mt-3">Stories That Inspire Trust</h2>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-7">
+      <div class="bg-light p-8 rounded-2xl">
+        <div class="text-yellow-500 text-xl">★★★★★</div>
+        <p class="text-slate-600 leading-7 mt-5">"The coordination team made it easier for us to understand the treatment enquiry and travel planning process."</p>
+        <div class="mt-6 border-t pt-5">
+          <h4 class="font-bold text-primary">Patient Story One</h4>
+          <p class="text-sm text-slate-500">International Patient</p>
+        </div>
+      </div>
+      <div class="bg-light p-8 rounded-2xl">
+        <div class="text-yellow-500 text-xl">★★★★★</div>
+        <p class="text-slate-600 leading-7 mt-5">"Having one point of contact for our questions helped us navigate the process with greater confidence."</p>
+        <div class="mt-6 border-t pt-5">
+          <h4 class="font-bold text-primary">Patient Story Two</h4>
+          <p class="text-sm text-slate-500">International Patient</p>
+        </div>
+      </div>
+      <div class="bg-light p-8 rounded-2xl">
+        <div class="text-yellow-500 text-xl">★★★★★</div>
+        <p class="text-slate-600 leading-7 mt-5">"The assistance with hospital communication and travel arrangements was helpful throughout our journey."</p>
+        <div class="mt-6 border-t pt-5">
+          <h4 class="font-bold text-primary">Patient Story Three</h4>
+          <p class="text-sm text-slate-500">International Patient</p>
+        </div>
+      </div>
+    </div>
+    <p class="text-xs text-slate-400 text-center mt-5">Sample testimonial copy for the design. Replace with genuine, consented patient reviews before publishing.</p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="py-24 bg-light">
+  <div class="max-w-3xl mx-auto px-6">
+    <div class="text-center mb-12">
+      <span class="text-secondary uppercase font-bold tracking-[3px] text-sm">FAQs</span>
+      <h2 class="section-title text-3xl md:text-4xl text-primary font-extrabold mt-3">Frequently Asked Questions</h2>
+    </div>
+
+    <div class="space-y-4">
+      <div class="faq-item bg-white rounded-xl p-6">
+        <button class="faq-question w-full flex justify-between items-center text-left font-bold text-primary">
+          How can I get a medical treatment consultation?
+          <span class="faq-icon text-secondary text-2xl transition">+</span>
+        </button>
+        <p class="faq-answer text-sm text-slate-500 leading-7 mt-4">Submit an enquiry with your treatment requirements. Our coordination team can help connect you with an appropriate healthcare provider.</p>
+      </div>
+
+      <div class="faq-item bg-white rounded-xl p-6">
+        <button class="faq-question w-full flex justify-between items-center text-left font-bold text-primary">
+          Can you help with medical visa guidance?
+          <span class="faq-icon text-secondary text-2xl transition">+</span>
+        </button>
+        <p class="faq-answer text-sm text-slate-500 leading-7 mt-4">We can provide general guidance about the medical visa process and relevant documents. Visa approval is decided by the relevant authorities.</p>
+      </div>
+
+      <div class="faq-item bg-white rounded-xl p-6">
+        <button class="faq-question w-full flex justify-between items-center text-left font-bold text-primary">
+          Can international patients compare hospitals?
+          <span class="faq-icon text-secondary text-2xl transition">+</span>
+        </button>
+        <p class="faq-answer text-sm text-slate-500 leading-7 mt-4">Patients can explore available hospital information and discuss suitable options with our coordination team.</p>
+      </div>
+
+      <div class="faq-item bg-white rounded-xl p-6">
+        <button class="faq-question w-full flex justify-between items-center text-left font-bold text-primary">
+          Do you arrange accommodation and transportation?
+          <span class="faq-icon text-secondary text-2xl transition">+</span>
+        </button>
+        <p class="faq-answer text-sm text-slate-500 leading-7 mt-4">Travel and accommodation guidance or coordination may be available depending on the services offered by the company.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="py-24">
+  <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-14">
+
+    <div>
+      <span class="text-secondary uppercase font-bold tracking-[3px] text-sm">Contact Us</span>
+      <h2 class="section-title text-3xl md:text-4xl text-primary font-extrabold mt-4">
+        Start Your Healthcare Journey Today
+      </h2>
+      <p class="text-slate-500 mt-5 leading-8">
+        Tell us what kind of medical assistance you are looking for.
+        Our team can contact you to discuss the next steps.
+      </p>
+
+      <div class="space-y-6 mt-9">
+        <div class="flex items-center gap-4">
+          <div class="w-12 h-12 bg-light rounded-xl flex items-center justify-center text-xl">📍</div>
+          <div>
+            <h4 class="font-bold text-primary">Our Location</h4>
+            <p class="text-sm text-slate-500">New Delhi, India</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-4">
+          <div class="w-12 h-12 bg-light rounded-xl flex items-center justify-center text-xl">📞</div>
+          <div>
+            <h4 class="font-bold text-primary">Phone Number</h4>
+            <p class="text-sm text-slate-500">+91 12345 67890</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-4">
+          <div class="w-12 h-12 bg-light rounded-xl flex items-center justify-center text-xl">✉️</div>
+          <div>
+            <h4 class="font-bold text-primary">Email Address</h4>
+            <p class="text-sm text-slate-500">info@meditravel.com</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="bg-white border border-slate-100 shadow-xl rounded-3xl p-7 md:p-9">
+      <h3 class="text-2xl font-extrabold text-primary">Request a Free Consultation</h3>
+      <p class="text-sm text-slate-500 mt-2">Share your details and our team will get in touch.</p>
+
+      <form id="enquiryForm" class="mt-7 space-y-5">
+        <div class="grid sm:grid-cols-2 gap-5">
+          <div>
+            <label class="block text-sm font-semibold text-primary mb-2" for="name">Full Name *</label>
+            <input id="name" name="name" required type="text" placeholder="Enter your name"
+              class="w-full border border-slate-200 rounded-lg px-4 py-3 outline-none focus:border-secondary">
+          </div>
+          <div>
+            <label class="block text-sm font-semibold text-primary mb-2" for="email">Email Address *</label>
+            <input id="email" name="email" required type="email" placeholder="Enter your email"
+              class="w-full border border-slate-200 rounded-lg px-4 py-3 outline-none focus:border-secondary">
+          </div>
+        </div>
+
+        <div class="grid sm:grid-cols-2 gap-5">
+          <div>
+            <label class="block text-sm font-semibold text-primary mb-2" for="phone">Phone Number *</label>
+            <input id="phone" name="phone" required type="tel" placeholder="+ Country code"
+              class="w-full border border-slate-200 rounded-lg px-4 py-3 outline-none focus:border-secondary">
+          </div>
+          <div>
+            <label class="block text-sm font-semibold text-primary mb-2" for="country">Your Country *</label>
+            <input id="country" name="country" required type="text" placeholder="Enter your country"
+              class="w-full border border-slate-200 rounded-lg px-4 py-3 outline-none focus:border-secondary">
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-sm font-semibold text-primary mb-2" for="treatment">Select Treatment *</label>
+          <select id="treatment" name="treatment" required
+            class="w-full border border-slate-200 rounded-lg px-4 py-3 outline-none focus:border-secondary bg-white">
+            <option value="">Choose a treatment</option>
+            <option>Cardiology</option>
+            <option>Orthopaedics</option>
+            <option>Oncology</option>
+            <option>Neurology</option>
+            <option>Fertility Care</option>
+            <option>General Surgery</option>
+            <option>Ophthalmology</option>
+            <option>Dental Care</option>
+            <option>Other</option>
+          </select>
+        </div>
+
+        <div>
+          <label class="block text-sm font-semibold text-primary mb-2" for="message">Your Message</label>
+          <textarea id="message" name="message" rows="4" placeholder="Tell us how we can help..."
+            class="w-full border border-slate-200 rounded-lg px-4 py-3 outline-none focus:border-secondary"></textarea>
+        </div>
+
+        <label class="flex items-start gap-3 text-xs text-slate-500">
+          <input type="checkbox" required class="mt-1 accent-teal-600">
+          I agree to be contacted regarding my enquiry and acknowledge the privacy policy.
+        </label>
+
+        <button type="submit" class="w-full bg-secondary hover:bg-primary text-white py-4 rounded-lg font-bold transition">
+          Submit Enquiry →
+        </button>
+        <p id="formMessage" class="text-sm text-center text-secondary" role="status" aria-live="polite"></p>
+        <p class="text-xs text-slate-400">Please do not submit emergency requests or sensitive medical records through this demo form.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-dark text-white pt-16">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-12 pb-14">
+
+      <div>
+        <h2 class="text-2xl font-extrabold">MEDI<span class="text-teal-400">TRAVEL</span></h2>
+        <p class="text-slate-300 text-sm leading-7 mt-5">
+          Connecting international patients with healthcare options
+          and practical medical travel assistance in India.
+        </p>
+      </div>
+
+      <div>
+        <h3 class="font-bold text-lg mb-5">Quick Links</h3>
+        <ul class="space-y-3 text-sm text-slate-300">
+          <li><a href="#home" class="hover:text-teal-300">Home</a></li>
+          <li><a href="#about" class="hover:text-teal-300">About Us</a></li>
+          <li><a href="#treatments" class="hover:text-teal-300">Treatments</a></li>
+          <li><a href="#hospitals" class="hover:text-teal-300">Hospitals</a></li>
+          <li><a href="#doctors" class="hover:text-teal-300">Doctors</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="font-bold text-lg mb-5">Patient Services</h3>
+        <ul class="space-y-3 text-sm text-slate-300">
+          <li><a href="#how-it-works" class="hover:text-teal-300">How It Works</a></li>
+          <li><a href="#contact" class="hover:text-teal-300">International Patient Services</a></li>
+          <li><a href="#contact" class="hover:text-teal-300">Travel & Accommodation</a></li>
+          <li><a href="#contact" class="hover:text-teal-300">Medical Visa Assistance</a></li>
+          <li><a href="#contact" class="hover:text-teal-300">FAQs</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="font-bold text-lg mb-5">Get In Touch</h3>
+        <p class="text-sm text-slate-300 leading-7">
+          New Delhi, India<br>
+          +91 12345 67890<br>
+          info@meditravel.com
+        </p>
+        <a href="#contact" class="inline-block mt-5 bg-secondary px-5 py-3 rounded-lg text-sm font-bold hover:bg-teal-700">Contact Us →</a>
+      </div>
+    </div>
+
+    <div class="border-t border-white/10 py-6 flex flex-col md:flex-row justify-between gap-4 text-xs text-slate-400">
+      <p>© 2026 Medi Travel. All Rights Reserved.</p>
+      <div class="flex flex-wrap gap-5">
+        <a href="#privacy" class="hover:text-white">Privacy Policy</a>
+        <a href="#terms" class="hover:text-white">Terms & Conditions</a>
+      </div>
+    </div>
+
+    <p class="text-xs text-slate-400 pb-6 leading-6">
+      Medical information on this website is for general informational purposes only.
+      Treatment decisions must be made with qualified healthcare professionals.
+      Medi Travel is a coordination service and does not replace medical advice.
+    </p>
+  </div>
+</footer>
+
+<!-- JAVASCRIPT -->
+<script>
+  // Mobile navigation
+  const menuBtn = document.getElementById('menuBtn');
+  const mobileMenu = document.getElementById('mobileMenu');
+
+  menuBtn.addEventListener('click', () => {
+    const isOpen = !mobileMenu.classList.contains('hidden');
+    mobileMenu.classList.toggle('hidden');
+    mobileMenu.classList.toggle('flex');
+    menuBtn.setAttribute('aria-expanded', String(!isOpen));
+    menuBtn.textContent = isOpen ? '☰' : '✕';
+  });
+
+  mobileMenu.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => {
+      mobileMenu.classList.add('hidden');
+      mobileMenu.classList.remove('flex');
+      menuBtn.textContent = '☰';
+      menuBtn.setAttribute('aria-expanded', 'false');
+    });
+  });
+
+  // FAQ accordion
+  document.querySelectorAll('.faq-question').forEach(button => {
+    button.addEventListener('click', () => {
+      const item = button.closest('.faq-item');
+      item.classList.toggle('active');
+    });
+  });
+
+  // Demo form validation and feedback
+  document.getElementById('enquiryForm').addEventListener('submit', event => {
+    event.preventDefault();
+
+    if (!event.currentTarget.reportValidity()) return;
+
+    document.getElementById('formMessage').textContent =
+      'Demo only: your enquiry has not been sent. Connect a backend to receive submissions.';
+
+    event.currentTarget.reset();
+  });
+</script>
+
+</body>
+</html>

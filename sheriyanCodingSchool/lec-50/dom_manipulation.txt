@@ -1,0 +1,15 @@
+css concept 
+
+css variable
+css custom variable
+
+
+# how to use it 
+
+:root {
+    --red:red;
+}
+
+.box {
+    color:var(--red)
+}
